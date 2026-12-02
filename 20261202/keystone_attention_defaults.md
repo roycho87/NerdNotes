@@ -2,7 +2,7 @@
 
 Follow-up to [test 19](../20261113/attention_sweep.md) and [test 20](../20261115/keystone_attention_motion_and_hybrid.md). Geiru Keystone Attention ships with balance 20 on the 13 lighting blocks. That looks stronger than it needs to be, and it has a cost (stiffer hair in test 20, and the keystone pulling the scenery back to clip 1's view in test 19). This test looks for the lowest balance that still holds brightness over 20 clips, on 10 scenes with 10 different characters.
 
-**Status:** running. The beach is done at balance 20, 10, 5, 3 and keystone only. The nine other scenes are rendering at 20, then 5, then keystone only.
+**Status:** running. The beach is done at balance 20, 10, 5, 3 and keystone only. The nine other scenes are done at 20; 5 and keystone only are rendering.
 
 ## Why 20 looks too high
 
@@ -76,4 +76,30 @@ Corner brightness against clip 1, frames 166–178.
 
 ### All ten scenes
 
-To come.
+Whole-frame brightness against clip 1, frames 166–178. In these scenes the camera travels, so the corner patches are scenery going past and jump around (on the neon street they read +18%); the whole frame is the steadier number. The beach table above uses the corner patches, so the two tables aren't directly comparable.
+
+**Balance 20**
+
+| Scene | Clip 5 | Clip 10 | Clip 15 | Clip 20 |
+|---|---|---|---|---|
+| Desert road | −9.7% | −9.6% | −8.4% | −9.0% |
+| Snow | −8.4% | −8.0% | −5.4% | −4.8% |
+| Marina | −9.5% | −7.7% | −5.8% | −8.8% |
+| Supermarket | −5.4% | −2.2% | −6.4% | −5.2% |
+| Cathedral | −4.5% | −4.4% | −4.4% | −5.6% |
+| Neon street | −5.7% | +0.3% | −2.5% | −3.3% |
+| Misty moor | −2.6% | −5.8% | −2.0% | −5.5% |
+| Ruined street | −2.8% | −3.2% | −3.8% | −4.4% |
+| Subway platform | −6.4% | −6.3% | −6.9% | −7.9% |
+
+* All nine hold through clip 20, between 0% and −10%. None keeps sliding.
+* The character still looks right at clip 20 in every scene.
+* The snow scene came out as a daytime forest road, not the night street in the prompt.
+
+**Balance 5**
+
+| Scene | Clip 5 | Clip 10 | Clip 15 | Clip 20 |
+|---|---|---|---|---|
+| Desert road | −9.2% | −11.5% | −10.8% | −11.1% |
+
+* Desert at 5 sits about 2 points under 20 and stays flat. The other eight scenes at 5, and all nine with keystone only, are still rendering.
