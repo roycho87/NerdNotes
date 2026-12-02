@@ -35,7 +35,7 @@ The node prints the keystone's real share of attention on the first step. On the
 
 ### Scenes and characters
 
-All reference pictures are AI-generated. Eight are character sheets (full body turnarounds plus head views); two are single photos, marked below.
+All reference pictures are AI-generated. All ten are character sheets (full body turnarounds plus head views).
 
 | # | Scene | Character | Seed |
 |---|---|---|---|
@@ -45,10 +45,10 @@ All reference pictures are AI-generated. Eight are character sheets (full body t
 | 4 | Marina | Blonde in a floral dress | 2103 |
 | 5 | Supermarket aisle | Man in a black pinstriped suit and fedora, with a moustache | 2104 |
 | 6 | Torch-lit cathedral | Woman with wavy auburn hair in a long cream dress | 2105 |
-| 7 | Neon street | Woman with long straight black hair in a grey cardigan (a single photo, not a sheet) | 2106 |
+| 7 | Neon street | Glowing blue hologram woman | 2106 |
 | 8 | Misty moor | Undead woman in an olive and purple dress | 2107 |
-| 9 | Ruins | Horned monster in a pink dress | 2108 |
-| 10 | Subway platform | Old man with a long white beard and a grey flat cap (a single photo, not a sheet) | 2109 |
+| 9 | Ruined city street | Chrome robot skeleton | 2108 |
+| 10 | Subway platform | Man with spiky black hair in a blue suit | 2109 |
 
 * Scenes 2 to 10 use the same 20 beats (walk, glance, look up, look back, turn, speed up, slow down, and so on) rewritten for each place, so the motion is comparable between scenes.
 * The lighting differs on purpose: daylight, night, snow, firelight, neon and flat white indoor light.
