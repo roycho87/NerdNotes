@@ -2,7 +2,7 @@
 
 Follow-up to [test 19](../20261113/attention_sweep.md) and [test 20](../20261115/keystone_attention_motion_and_hybrid.md). Geiru Keystone Attention ships with balance 20 on the 13 lighting blocks. That looks stronger than it needs to be, and it has a cost (stiffer hair in test 20, and the keystone pulling the scenery back to clip 1's view in test 19). This test looks for the lowest balance that still holds brightness over 20 clips, on 10 scenes with 10 different characters.
 
-**Status:** running. The beach chains at balance 20 and 10 are rendering; results go in the tables below as they finish.
+**Status:** running. Beach at balance 20 and 10 is done; 5, 3 and keystone only (no attention) are rendering.
 
 ## Why 20 looks too high
 
@@ -57,7 +57,18 @@ All reference pictures are AI-generated. Eight are character sheets (full body t
 
 ### Beach
 
-To come.
+Corner brightness against clip 1, frames 166–178.
+
+| Balance | Clip 5 | Clip 10 | Clip 15 | Clip 20 | Worst clip | Average, clips 11–20 |
+|---|---|---|---|---|---|---|
+| 20 | −10.3% | −10.1% | −10.7% | −9.3% | −12.0% | −10.4% |
+| 10 | −11.6% | −10.4% | −11.2% | −10.1% | −12.6% | −11.1% |
+| 5 | | | | | | |
+| 3 | | | | | | |
+| Keystone only | | | | | | |
+
+* Balance 20 lands where it did in test 19 (about −10%, flat from clip 4 on).
+* Balance 10 holds just as flat, under a point darker on average. Halving the balance costs almost nothing here, which fits the attention share levelling off.
 
 ### All ten scenes
 
