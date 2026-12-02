@@ -2,7 +2,7 @@
 
 Follow-up to [test 19](../20261113/attention_sweep.md) and [test 20](../20261115/keystone_attention_motion_and_hybrid.md). Geiru Keystone Attention ships with balance 20 on the 13 lighting blocks. That looks stronger than it needs to be, and it has a cost (stiffer hair in test 20, and the keystone pulling the scenery back to clip 1's view in test 19). This test looks for the lowest balance that still holds brightness over 20 clips, on 10 scenes with 10 different characters.
 
-**Status:** running. Beach at balance 20 and 10 is done; 5, 3 and keystone only (no attention) are rendering.
+**Status:** running. The beach is done at balance 20, 10, 5, 3 and keystone only. The nine other scenes are rendering at 20, then 5, then keystone only.
 
 ## Why 20 looks too high
 
@@ -31,7 +31,7 @@ The node prints the keystone's real share of attention on the first step. On the
 
 1. Beach at balance 20 and 10.
 2. Keep halving (5, 3, ...) until the brightness stops holding, then fill in around the edge.
-3. Run the lowest value that held, and 20 for comparison, on the nine other scenes.
+3. Run the lowest value that held (5), 20 and keystone only on the nine other scenes.
 
 ### Scenes and characters
 
@@ -59,16 +59,20 @@ All reference pictures are AI-generated. All ten are character sheets (full body
 
 Corner brightness against clip 1, frames 166–178.
 
-| Balance | Clip 5 | Clip 10 | Clip 15 | Clip 20 | Worst clip | Average, clips 11–20 |
-|---|---|---|---|---|---|---|
-| 20 | −10.3% | −10.1% | −10.7% | −9.3% | −12.0% | −10.4% |
-| 10 | −11.6% | −10.4% | −11.2% | −10.1% | −12.6% | −11.1% |
-| 5 | | | | | | |
-| 3 | | | | | | |
-| Keystone only | | | | | | |
+| Balance | Clip 2 | Clip 5 | Clip 8 | Clip 10 | Clip 12 | Clip 15 | Clip 18 | Clip 20 |
+|---|---|---|---|---|---|---|---|---|
+| 20 | −6.8% | −10.3% | −9.6% | −10.1% | −11.4% | −10.7% | −10.3% | −9.3% |
+| 10 | −6.6% | −11.6% | −12.1% | −10.4% | −12.0% | −11.2% | −11.3% | −10.1% |
+| 5 | −5.8% | −13.5% | −12.7% | −8.8% | −11.6% | −12.7% | −10.4% | −10.7% |
+| 3 | −5.6% | −14.2% | −13.5% | −11.4% | −14.8% | −17.0% | −12.8% | −14.0% |
+| Keystone only | −5.6% | −12.9% | −16.0% | −15.9% | −18.0% | −20.8% | −19.3% | −20.8% |
 
 * Balance 20 lands where it did in test 19 (about −10%, flat from clip 4 on).
-* Balance 10 holds just as flat, under a point darker on average. Halving the balance costs almost nothing here, which fits the attention share levelling off.
+* Balance 10 holds just as flat, under a point darker on average.
+* Balance 5 still holds (about −11% over clips 10–20), but it wobbles more from clip to clip.
+* Balance 3 starts to slip: −17% at clip 15 and about −14% at the end.
+* Keystone only keeps darkening, to about −21% by clip 15.
+* So on the beach the edge is between 3 and 5. Balance 4 and 7 are queued to fill it in.
 
 ### All ten scenes
 
