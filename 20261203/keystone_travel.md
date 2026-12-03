@@ -39,17 +39,13 @@ Every frame of every clip was shrunk to 68×120 and compared with the beach:
 
 ![Colour match to the beach and picture match to the keystone over the whole chain, four settings](media/travel_chart.png)
 
-![The last frame of every clip, four settings](media/travel_clip_ends.jpg)
+![The keystone and the last frame of every clip, five settings](media/travel_clip_ends.jpg)
 
-The last frame of every clip.
+The keystone (clip 1, frame 0, decoded) on the left, then the last frame of every clip.
 
-![The last frame of every clip, no keystone](media/travel_base_clip_ends.jpg)
+![The keystone and frame 60 of every clip, five settings](media/travel_frame60.jpg)
 
-The same for the no-keystone baseline.
-
-![Frame 60 of every clip, four settings](media/travel_frame60.jpg)
-
-Frame 60 of every clip, just after she reaches the way in.
+The keystone, then frame 60 of every clip, just after she reaches the way in.
 
 ### Returns to the beach
 

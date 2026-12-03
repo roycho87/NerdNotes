@@ -16,13 +16,13 @@ Repeat of [test 25](keystone_travel.md) with the timestamps taken out of the pro
 
 ![Colour match to the beach and picture match to the keystone over the whole chain, five settings](media/travel_free_chart.png)
 
-![The last frame of every clip, five settings](media/travel_free_clip_ends.jpg)
+![The keystone and the last frame of every clip, five settings](media/travel_free_clip_ends.jpg)
 
-The last frame of every clip.
+The keystone (clip 1, frame 0, decoded) on the left, then the last frame of every clip.
 
-![Frame 60 of every clip, five settings](media/travel_free_frame60.jpg)
+![The keystone and frame 60 of every clip, five settings](media/travel_free_frame60.jpg)
 
-Frame 60 of every clip.
+The keystone, then frame 60 of every clip.
 
 ### Returns to the beach
 
