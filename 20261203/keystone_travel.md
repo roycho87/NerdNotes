@@ -24,7 +24,7 @@ Follow-up to [test 24](../20261202/keystone_attention_defaults.md), which found 
 | 10 | Old library hall | Stairs up through wooden doors |
 
 * Each prompt has her reach the way in at 2 seconds and be fully inside the new place by 4 seconds.
-* Four chains: balance 20, 10, 5 and keystone only (no attention).
+* Five chains: balance 20, 10, 5, keystone only (no attention), and a baseline with no keystone and no attention (added later the same day).
 * The PC crashed once during balance 20 (clip 7). The chain was picked up from clip 7 with the same settings.
 
 ## What was measured
@@ -43,17 +43,21 @@ Every frame of every clip was shrunk to 68×120 and compared with the beach:
 
 The last frame of every clip.
 
+![The last frame of every clip, no keystone](media/travel_base_clip_ends.jpg)
+
+The same for the no-keystone baseline.
+
 ![Frame 60 of every clip, four settings](media/travel_frame60.jpg)
 
 Frame 60 of every clip, just after she reaches the way in.
 
 ### Returns to the beach
 
-None, at any setting.
+None, at any setting, and none in the baseline either.
 
 * By eye, every clip reaches its new place, and the last frame of every clip shows the place the prompt asked for at all four settings.
 * After clip 2, the colour match never comes back near the beach level. The highest reading after leaving is 0.61 (the meadow, at every setting), against 0.85 or more on the beach.
-* The picture match to the keystone drops from about 0.6 on the beach to between −0.15 and 0.3 for the rest of the chain, and the four settings run together.
+* The picture match to the keystone drops from about 0.6 on the beach to between −0.15 and 0.3 for the rest of the chain, and all five chains run together.
 
 ### Cuts
 
@@ -63,16 +67,18 @@ None, at any setting.
 | Balance 10 | 8 |
 | Balance 5 | 7 |
 | Keystone only | 7 |
+| No keystone | 2 |
 
-* The cuts land in the same clips at every setting (2, 7, 8 and 10 in all four), and almost all of them sit at frames 44 to 50 or 98 to 105.
-* Those are the 2-second and 4-second marks the prompts set for "reaches the way in" and "fully inside". So these cuts come from the prompts asking for a change of place at a set time, not from the attention.
-* The 2-second mark is also just after the held frames end (frame 39), so this test can't separate "cut at the end of the context" from "cut at the prompt's 2-second beat".
+* With the keystone on, the cuts land in the same clips at every setting (2, 7, 8 and 10), and almost all of them sit at frames 44 to 50 or 98 to 105: the 2-second and 4-second marks the prompts set for "reaches the way in" and "fully inside".
+* The baseline cuts only in clip 2 (the same two cuts the others have there). Clips 7, 8 and 10 change place smoothly without the keystone.
+* So the timed prompts cause the clip 2 cuts, but the keystone itself adds the other five (clips 7, 8 and 10). Keystone Attention adds nothing on top of the keystone: 7, 8 and 7 against 7.
+* The 2-second mark is also just after the held frames end (frame 39), so this test can't separate "cut at the end of the context" from "cut at the prompt's 2-second beat". [Test 26](keystone_travel_free.md) repeats it with no times in the prompts.
 
 ## What this says
 
 * Keystone Attention at 20, 10 or 5 did not pull this chain back to the beach. When the prompt moves her somewhere new, she goes there and stays there.
 * So the extra keystone-likeness in test 24 looks like the chain staying closer to the keystone's look in a scene that stays in one place, not the keystone dragging a new place back to the old one.
-* The attention doesn't add cuts here either: the same clips cut with and without it.
+* The attention doesn't add cuts: the same clips cut with and without it. The keystone does: a chain with no keystone at all cut in one clip instead of four.
 
 ### Limits
 
