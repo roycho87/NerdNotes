@@ -2,7 +2,7 @@
 
 Follow-up to [test 19](../20261113/attention_sweep.md) and [test 20](../20261115/keystone_attention_motion_and_hybrid.md). Geiru Keystone Attention ships with balance 20 on the 13 lighting blocks. That looks stronger than it needs to be, and it has a cost (stiffer hair in test 20, and the keystone pulling the scenery back to clip 1's view in test 19). This test looks for the lowest balance that still holds brightness over 20 clips, on 10 scenes with 10 different characters.
 
-**Status:** the planned runs are done. One follow-up is rendering: the nine other scenes at balance 10.
+**Status:** done.
 
 ## Why 20 looks too high
 
@@ -31,7 +31,7 @@ The node prints the keystone's real share of attention on the first step. On the
 
 1. Beach at balance 20 and 10.
 2. Keep halving (5, 3, ...) until the brightness stops holding, then fill in around the edge.
-3. Run the lowest value that held (5), 20 and keystone only on the nine other scenes.
+3. Run the lowest value that held (5), 20 and keystone only on the nine other scenes. 10 was added on those scenes afterwards.
 
 ### Scenes and characters
 
@@ -98,6 +98,23 @@ Whole-frame brightness against clip 1, frames 166–178. In these scenes the cam
 * The character still looks right at clip 20 in every scene.
 * The snow scene came out as a daytime forest road, not the night street in the prompt.
 
+**Balance 10**
+
+| Scene | Clip 5 | Clip 10 | Clip 15 | Clip 20 |
+|---|---|---|---|---|
+| Desert road | −9.7% | −10.6% | −9.2% | −9.9% |
+| Snow | −7.0% | −7.9% | −3.5% | −6.5% |
+| Marina | −9.6% | −8.4% | −5.7% | −7.1% |
+| Supermarket | −6.4% | −2.1% | −5.7% | −5.6% |
+| Cathedral | −6.7% | −6.2% | −3.1% | −4.9% |
+| Neon street | −7.9% | −1.7% | −5.4% | −2.8% |
+| Misty moor | −3.0% | −6.1% | −4.7% | −6.1% |
+| Ruined street | −3.1% | −5.5% | +4.4% | −2.2% |
+| Subway platform | −6.5% | −3.1% | −9.2% | −8.3% |
+
+* 10 matches 20: the average over all nine scenes and checkpoints is −5.8% at 10 against −5.6% at 20, and 27 of the 36 checkpoints are within 2 points of each other.
+* It doesn't have the mid-chain dips 5 has. The marina at clip 10 is −8.4% (−14.2% at 5), and the ruined street never goes below −5.5% (−14.9% at 5). The one odd reading is the ruined street at clip 15, which is 4.4% brighter than clip 1.
+
 **Balance 5**
 
 | Scene | Clip 5 | Clip 10 | Clip 15 | Clip 20 | Average against balance 20 |
@@ -138,14 +155,15 @@ Whole-frame brightness against clip 1, frames 166–178. In these scenes the cam
 | Balance | Average | Average at clip 20 | Worst checkpoint |
 |---|---|---|---|
 | 20 | −5.6% | −6.1% | −9.7% |
+| 10 | −5.8% | −5.9% | −10.6% |
 | 5 | −6.8% | −7.2% | −14.9% |
 | Keystone only | −9.7% | −10.5% | −26.4% |
 
 ## What this says about the default
 
-* 20 is more than the brightness hold needs. On the beach 10 holds as flat as 20, and on the nine other scenes even 5 holds, about a point darker on average.
-* 5 is where it starts to cost something: two scenes dip mid-chain (−14.9% and −14.2%) where 20 stays within a few points, and on the beach it wobbles more from clip to clip. Below 5 the beach slips (3 reaches −17%; 4 still holds at −11.4% at clip 20).
-* 10 is the candidate for a new default: half the balance, with no measurable loss on the beach. It has only been run on the beach so far, so the nine other scenes are rendering at 10 now to check it.
+* 20 is more than the brightness hold needs. 10 holds just as well: as flat as 20 on the beach, and level with it on the nine other scenes (−5.8% against −5.6% on average).
+* 5 still holds, but it starts to cost something: about a point darker on average, two scenes dip mid-chain (−14.9% and −14.2%) where 10 and 20 stay within a few points, and on the beach it wobbles more from clip to clip. Below 5 the beach slips (3 reaches −17%; 4 still holds at −11.4% at clip 20).
+* So on these numbers 10 is a safe new default: half the balance with no measurable loss of the brightness hold, and a margin above the point where it starts to give.
 
 ### Limits
 
