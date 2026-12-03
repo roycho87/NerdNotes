@@ -229,6 +229,7 @@ Hard cuts miss a clip that gets pulled toward the keystone without a clean cut, 
 ### Limits
 
 * Numbers only. Nobody has compared the clips by eye yet for the things 20 was suspected of (stiff hair, the scenery pulling back to clip 1's view), which is the reason for lowering it in the first place.
-* One seed per scene, so 7 snaps against 8, or 4 against 7, could be luck.
+* Ten scenes with ten seeds, characters and sets of prompts, and every setting of a scene shares its seed. The findings that show up across all ten (attention holds brightness, 10 holds as well as 20, attention keeps clips closer to the keystone) are not seed luck.
+* The neon street result is one scene on one seed. 15 of the 22 snaps come from it, so it isn't clear whether it is the scene (dark, self-lit, a hologram character) or that seed. For the same reason the small gaps in the snap counts (7 against 8, 4 against 7) could be luck.
 * The likeness score compares small grayscale frames. It can't tell a clip that was pulled back to the keystone from a shot that naturally came back to a similar view, and it only catches sudden snaps at the handover, not a slow pull over a whole clip. The 0.15 line is a choice; moving it changes the counts.
 * The whole-frame number moves with what is in the shot (a turn, a different stretch of scenery), so single checkpoints a few points apart don't mean much; the averages and the trend over the chain do.
