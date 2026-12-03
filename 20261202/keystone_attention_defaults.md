@@ -53,6 +53,10 @@ All reference pictures are AI-generated. All ten are character sheets (full body
 * Scenes 2 to 10 use the same 20 beats (walk, glance, look up, look back, turn, speed up, slow down, and so on) rewritten for each place, so the motion is comparable between scenes.
 * The lighting differs on purpose: daylight, night, snow, firelight, neon and flat white indoor light.
 
+![Frame 39 of clip 1 in each of the ten scenes](media/scenes_clip1_frame39.jpg)
+
+Frame 39 of clip 1 in each scene. Every chain of a scene continues from this clip.
+
 ## Results
 
 ### Beach
@@ -159,14 +163,72 @@ Whole-frame brightness against clip 1, frames 166–178. In these scenes the cam
 | 5 | −6.8% | −7.2% | −14.9% |
 | Keystone only | −9.7% | −10.5% | −26.4% |
 
+### Every clip
+
+The tables above only look at clips 5, 10, 15 and 20. This is the same whole-frame measurement for every clip, on all ten scenes (the beach included).
+
+![Brightness against clip 1 for every clip, ten scenes, four settings](media/brightness_every_clip.png)
+
+* Thin lines are single scenes, bold lines are the average of the ten, and the thin vertical bars are the spread between scenes (±1 standard deviation).
+
+| Balance | Average of clips 2–20 | Average at clip 20 |
+|---|---|---|
+| 20 | −6.2% | −6.6% |
+| 10 | −6.4% | −6.4% |
+| 5 | −7.0% | −7.7% |
+| Keystone only | −9.7% | −11.4% |
+
+* Same picture as the checkpoints: 20 and 10 run together, 5 sits a little lower, and keystone only keeps sinking and spreads out far more between scenes (±8.2 at clip 20, against about ±2.8 with attention).
+* The ruined street's clip 2 is −37% to −44% at every setting, attention or not. It is a different shot, not a brightness drift.
+* The numbers are in [data/brightness_every_clip.json](data/brightness_every_clip.json).
+
+### Cuts at the end of the context
+
+Each clip opens with 39 frames held from the clip before. A hard cut was counted when one frame-to-frame change in the frames around that handover was at least 1.6 times the changes around it. They are the X marks on the chart above.
+
+| Balance | Cuts in 190 joins |
+|---|---|
+| 20 | 2 (neon street clip 20, misty moor clip 20) |
+| 10 | 0 |
+| 5 | 2 (neon street clips 10 and 12) |
+| Keystone only | 0 |
+
+* 4 cuts in 760 joins. Hard cuts at the handover are rare at every setting.
+
+### Is the keystone taking over?
+
+Hard cuts miss a clip that gets pulled toward the keystone without a clean cut, so every clip was also compared with the keystone itself (clip 1, frame 0).
+
+* Frames were shrunk to 68×120 grayscale and scored with a correlation, so overall brightness doesn't count: 1 is the same picture, 0 is nothing alike.
+* "Likeness" is the average over frames 70, 100, 130, 160 and 190 of the clip.
+* A "snap" is a clip whose likeness jumps up by 0.15 or more from just before the end of the context (frames 30, 34) to just after it (frames 46, 50).
+
+![How much each clip looks like the keystone, and the snaps toward it at the end of the context](media/keystone_influence_every_clip.png)
+
+| Balance | Average likeness | Snaps in 190 clips | In the neon street | In the other nine scenes |
+|---|---|---|---|---|
+| 20 | 0.63 | 7 | 5 of 19 | 2 of 171 |
+| 10 | 0.62 | 8 | 6 of 19 | 2 of 171 |
+| 5 | 0.61 | 4 | 4 of 19 | 0 of 171 |
+| Keystone only | 0.53 | 3 | 0 of 19 | 3 of 171 |
+
+* With attention on, clips look more like the keystone than keystone-only clips in all ten scenes. 20, 10 and 5 are almost level: it is turning attention on that makes the difference, not the balance number.
+* Keystone-only chains drift away from the keystone as they go. The desert falls from 0.65 at clip 2 to 0.46 at clip 20; with attention it stays near 0.72.
+* Snaps are rare overall (2% to 4% of clips), but they are not spread evenly. 15 of the 22 are in the neon street, where about one clip in four snaps with attention on and none do without it.
+* In the other nine scenes attention doesn't raise the count (2, 2 and 0 against 3 for keystone only).
+* Lowering the balance from 20 to 10 doesn't reduce the snaps. 5 is the first setting with fewer, and the neon street still snaps four times there.
+* The numbers (likeness ×100 before the handover, after it, and late in the clip) are in [data/keystone_likeness_every_clip.json](data/keystone_likeness_every_clip.json).
+
 ## What this says about the default
 
 * 20 is more than the brightness hold needs. 10 holds just as well: as flat as 20 on the beach, and level with it on the nine other scenes (−5.8% against −5.6% on average).
 * 5 still holds, but it starts to cost something: about a point darker on average, two scenes dip mid-chain (−14.9% and −14.2%) where 10 and 20 stay within a few points, and on the beach it wobbles more from clip to clip. Below 5 the beach slips (3 reaches −17%; 4 still holds at −11.4% at clip 20).
 * So on these numbers 10 is a safe new default: half the balance with no measurable loss of the brightness hold, and a margin above the point where it starts to give.
+* What the numbers don't show is a gain from going to 10. The keystone's pull is the same at 10 as at 20 (likeness 0.62 against 0.63, 8 snaps against 7), and the neon street snaps just as often. 10 costs nothing, but it doesn't fix that scene either.
 
 ### Limits
 
-* Brightness numbers only. Nobody has compared the clips by eye yet for the things 20 was suspected of (stiff hair, the scenery pulling back to clip 1's view), which is the reason for lowering it in the first place.
-* One seed per scene, measured at clips 5, 10, 15 and 20 (every clip on the beach for 20, 10, 5, 3 and keystone only).
+* Numbers only. Nobody has compared the clips by eye yet for the things 20 was suspected of (stiff hair, the scenery pulling back to clip 1's view), which is the reason for lowering it in the first place.
+* One seed per scene, so 7 snaps against 8, or 4 against 7, could be luck.
+* The likeness score compares small grayscale frames. It can't tell a clip that was pulled back to the keystone from a shot that naturally came back to a similar view, and it only catches sudden snaps at the handover, not a slow pull over a whole clip. The 0.15 line is a choice; moving it changes the counts.
 * The whole-frame number moves with what is in the shot (a turn, a different stretch of scenery), so single checkpoints a few points apart don't mean much; the averages and the trend over the chain do.
