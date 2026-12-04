@@ -6,6 +6,8 @@ Follow-up to [test 24](../20261202/keystone_attention_defaults.md), which found 
 
 **Status:** done (one 20-clip chain per scene and setting).
 
+**Decision (roycho, Dec 4 2026):** the default balance is now **10** (was 20), in Geiru Keystone Attention and Geiru Hybrid Windows (suite 1.1.27), in all the suite's example workflows, and in H3 Latent 0 Attention on the MultiRef fork.
+
 ## Setup
 
 * Same as test 24: keystone front, context noise 1.0 linear, Geiru Keystone Attention on the lighting blocks 31–33, 36–44, 47 from the context slice, Sage attention, 544×960, 192 frames, 39 held frames, suite 1.1.20.
@@ -49,6 +51,7 @@ The keystone (clip 1, frame 0, decoded) on the left, then frame 172 of clip 20 a
 
 * On these three scenes any value from 5 to 10 holds brightness about as well as 20.
 * Together with test 24 (5 a little worse across ten scenes, 3 and 4 clearly worse on the beach), 10 still looks like the safe default with a margin; going lower than about 7 starts to eat into that margin on the scene that drifts the most (the beach).
+* Default changed to 10 (see the decision at the top).
 * Brightness only. Nobody has compared these by eye for anything else the balance changes.
 
 ### Limits

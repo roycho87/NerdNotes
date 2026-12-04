@@ -4,6 +4,8 @@ Follow-up to [test 19](../20261113/attention_sweep.md) and [test 20](../20261115
 
 **Status:** done.
 
+
+**Decision (roycho, Dec 4 2026):** the default balance is now **10** (was 20), after [test 27](../20261203/keystone_balance_5to10.md) checked 6–9 as well.
 ## Why 20 looks too high
 
 The node prints the keystone's real share of attention on the first step. On the beach benchmark at 192 frames:
