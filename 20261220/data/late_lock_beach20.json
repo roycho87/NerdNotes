@@ -1,0 +1,296 @@
+{
+ "note": "Brightness of frames 166-178 (gray, 136x240) against the same frames of each chain's own clip 1, percent. Corners: four 34x60 patches.",
+ "runs": {
+  "no_protection_test16": [
+   {
+    "clip": 2,
+    "whole": -4.53,
+    "corners": -8.2
+   },
+   {
+    "clip": 3,
+    "whole": -8.15,
+    "corners": -12.45
+   },
+   {
+    "clip": 4,
+    "whole": -12.91,
+    "corners": -16.61
+   },
+   {
+    "clip": 5,
+    "whole": -18.68,
+    "corners": -22.02
+   },
+   {
+    "clip": 6,
+    "whole": -17.06,
+    "corners": -21.47
+   },
+   {
+    "clip": 7,
+    "whole": -18.5,
+    "corners": -24.77
+   },
+   {
+    "clip": 8,
+    "whole": -22.62,
+    "corners": -26.91
+   },
+   {
+    "clip": 9,
+    "whole": -27.64,
+    "corners": -38.31
+   },
+   {
+    "clip": 10,
+    "whole": -27.29,
+    "corners": -32.22
+   },
+   {
+    "clip": 11,
+    "whole": -27.77,
+    "corners": -32.46
+   },
+   {
+    "clip": 12,
+    "whole": -28.62,
+    "corners": -33.99
+   },
+   {
+    "clip": 13,
+    "whole": -28.91,
+    "corners": -34.93
+   },
+   {
+    "clip": 14,
+    "whole": -28.47,
+    "corners": -37.01
+   },
+   {
+    "clip": 15,
+    "whole": -27.32,
+    "corners": -37.08
+   },
+   {
+    "clip": 16,
+    "whole": -26.49,
+    "corners": -37.99
+   },
+   {
+    "clip": 17,
+    "whole": -27.25,
+    "corners": -40.02
+   },
+   {
+    "clip": 18,
+    "whole": -29.71,
+    "corners": -41.46
+   },
+   {
+    "clip": 19,
+    "whole": -15.08,
+    "corners": -28.63
+   },
+   {
+    "clip": 20,
+    "whole": -30.43,
+    "corners": -43.74
+   }
+  ],
+  "defaults_no_late_lock": [
+   {
+    "clip": 2,
+    "whole": -9.15,
+    "corners": -17.45
+   },
+   {
+    "clip": 3,
+    "whole": -11.39,
+    "corners": -20.44
+   },
+   {
+    "clip": 4,
+    "whole": -12.83,
+    "corners": -21.72
+   },
+   {
+    "clip": 5,
+    "whole": -12.05,
+    "corners": -21.71
+   },
+   {
+    "clip": 6,
+    "whole": -11.99,
+    "corners": -21.53
+   },
+   {
+    "clip": 7,
+    "whole": -13.12,
+    "corners": -22.85
+   },
+   {
+    "clip": 8,
+    "whole": -14.27,
+    "corners": -24.0
+   },
+   {
+    "clip": 9,
+    "whole": -11.02,
+    "corners": -21.82
+   },
+   {
+    "clip": 10,
+    "whole": -11.6,
+    "corners": -21.66
+   },
+   {
+    "clip": 11,
+    "whole": -12.77,
+    "corners": -22.31
+   },
+   {
+    "clip": 12,
+    "whole": -13.57,
+    "corners": -23.24
+   },
+   {
+    "clip": 13,
+    "whole": -13.55,
+    "corners": -23.13
+   },
+   {
+    "clip": 14,
+    "whole": -13.02,
+    "corners": -22.51
+   },
+   {
+    "clip": 15,
+    "whole": -13.33,
+    "corners": -23.29
+   },
+   {
+    "clip": 16,
+    "whole": -5.81,
+    "corners": -5.87
+   },
+   {
+    "clip": 17,
+    "whole": -10.82,
+    "corners": -19.2
+   },
+   {
+    "clip": 18,
+    "whole": -12.66,
+    "corners": -22.24
+   },
+   {
+    "clip": 19,
+    "whole": -12.0,
+    "corners": -23.27
+   },
+   {
+    "clip": 20,
+    "whole": -12.42,
+    "corners": -21.75
+   }
+  ],
+  "late_lock_4": [
+   {
+    "clip": 2,
+    "whole": -6.42,
+    "corners": -9.15
+   },
+   {
+    "clip": 3,
+    "whole": -9.88,
+    "corners": -13.2
+   },
+   {
+    "clip": 4,
+    "whole": -12.61,
+    "corners": -16.18
+   },
+   {
+    "clip": 5,
+    "whole": -15.71,
+    "corners": -19.94
+   },
+   {
+    "clip": 6,
+    "whole": -14.69,
+    "corners": -19.23
+   },
+   {
+    "clip": 7,
+    "whole": -16.88,
+    "corners": -21.84
+   },
+   {
+    "clip": 8,
+    "whole": -17.97,
+    "corners": -23.43
+   },
+   {
+    "clip": 9,
+    "whole": -18.48,
+    "corners": -29.33
+   },
+   {
+    "clip": 10,
+    "whole": -18.98,
+    "corners": -26.25
+   },
+   {
+    "clip": 11,
+    "whole": -18.84,
+    "corners": -26.98
+   },
+   {
+    "clip": 12,
+    "whole": -17.78,
+    "corners": -26.6
+   },
+   {
+    "clip": 13,
+    "whole": -18.75,
+    "corners": -26.93
+   },
+   {
+    "clip": 14,
+    "whole": -16.65,
+    "corners": -25.07
+   },
+   {
+    "clip": 15,
+    "whole": -16.25,
+    "corners": -24.69
+   },
+   {
+    "clip": 16,
+    "whole": -14.4,
+    "corners": -19.84
+   },
+   {
+    "clip": 17,
+    "whole": -16.92,
+    "corners": -22.99
+   },
+   {
+    "clip": 18,
+    "whole": -19.4,
+    "corners": -24.1
+   },
+   {
+    "clip": 19,
+    "whole": -21.93,
+    "corners": -29.67
+   },
+   {
+    "clip": 20,
+    "whole": -18.21,
+    "corners": -25.24
+   }
+  ]
+ }
+}
