@@ -1,6 +1,6 @@
 # Test 30: refining each clip's own frame 0 as the keystone
 
-> **In progress, run by Claude with roycho directing it.** Only single-frame tests so far. No chain has been measured yet, so nothing here says whether this slows degradation.
+> **In progress, run by Claude with roycho directing it.** The single-frame tests look promising. The first chain (20 clips at denoise 0.2) is rendering, and nothing has been measured yet, so nothing here says whether this slows degradation.
 
 ## The question
 
@@ -14,9 +14,9 @@ roycho's idea: skip clip 1. Take the frame 0 each clip already carries over from
 2. For each clip after that, take its context frame 0 and refine it, using the prompt of the clip that frame came from and the same reference picture.
 3. Put the refined latent into Geiru Keystone in place of clip 1's. The node itself doesn't change.
 4. Sample the clip as normal, with Keystone Attention at 10 and context noise at 1.
-5. Do that for 10 clips, then again at a higher denoise.
+5. Do that for 20 clips at denoise 0.2, and see how it looks before trying anything higher.
 
-The comparison is the same chain with the normal clip 1 keystone: same seed, prompts and settings. The chains are on hold until the refined frame looks right.
+The comparison is the same chain with the normal clip 1 keystone: same seed, prompts and settings.
 
 ## Setup for the frame tests
 
@@ -44,17 +44,40 @@ The frame was scaled up 2.5×, which is the largest size under 4 MP that keeps t
 - **At full size the refine is clean.** The face, hair and dress hold together at all three strengths. 0.2 stays closest to the original. 0.6 redraws the most, and changes the rocks and the waves.
 - **Shrinking the latent doesn't work.** Scaling the latent to 0.4 (area) turns the picture into blocks. An H3 latent can't be resized like a picture.
 - **Shrinking the picture and encoding it again mostly works.** The body, dress and background come through, but small specks show up around the mouth, even at 0.2, where the full-size picture is clean. So that damage comes from the shrink and re-encode, not from the refine.
-- **1360 wide leaves a faint stripe down the right edge.** A run at 3× (1632 × 2880) doesn't have it. The likely cause is that 1360 gives an odd number of latent columns (85), and H3 works in pairs.
+- **1360 wide leaves a faint stripe down the right edge.** That size gives an odd number of latent columns (85), and H3 works in pairs.
+
+### At an even size (1504 × 2656)
+
+1504 × 2656 is 3.99 MP with an even number of latent columns and rows (94 × 166). The shape is off by less than half a pixel at clip size.
+
+![Refined at 1504 x 2656, full size on top, shrunk below](media/refine_1504x2656_side_by_side.jpg)
+
+![The face up close](media/refine_1504x2656_face_closeup.jpg)
+
+- **The stripe is gone.**
+- **0.2 looks like the one to use.** It cleans the frame and leaves the picture where it was. 0.4 adds detail and keeps the background nearly the same. 0.6 has the most detail, but it redraws the waves and the dress pattern and adds a cloud. A keystone that redraws the background could pull the clip toward the wrong thing.
+- The specks around the mouth in the close-up are still there after the shrink. They're small at normal size.
+
+## The open problem: getting back down to size
+
+The image model needs a big frame and the clip needs a small one, and a plain resize of the latent doesn't work. So every clip's keystone has to be decoded, shrunk as a picture and encoded again. That's one more trip through the VAE for the frame everything else leans on.
+
+A small network that turns a big H3 latent into a small one would skip that. We couldn't find one for H3: the H3 latent resizers we found only go up. It has been done for other models:
+
+- **Wan 2.1 / 2.2:** LBH-123-AI's [Wan latent resizer](https://github.com/LBH-123-AI/Comfyui-Wan-latent-Resizer) goes up and down.
+- **SDXL:** Chris Wendler's [latent downscaler](https://github.com/wendlerc/latent_downscaling), with training code (MIT).
+
+roycho's idea for training one is simple. Take pictures of 4 MP or more, encode each one at full size and again at the small size, and train the network to turn the first latent into the second. Single pictures are enough, because the keystone is a single frame. One thing to watch: the small latents it learns from come from the same shrink and encode used now, so it may save the decode without looking any cleaner.
 
 ## Limits
 
-- One frame, one scene, one seed, judged by eye.
+- One frame, one scene, one seed, judged by eye. The chain isn't in these results.
 - Alex240z's sampler hasn't been compared with a plain sampler here, so its part in any of this isn't known.
 
 ## Next
 
-- Get the frame back to clip size without damaging the mouth.
-- Then run the 10-clip chains against the normal keystone.
+- Finish the 20-clip chain at denoise 0.2 and compare it with the clip 1 keystone.
+- Look into training an H3 latent downscaler.
 - Possible later addition: matching the refined frame's colour to clip 1.
 
 ## Credits
