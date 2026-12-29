@@ -1,0 +1,331 @@
+{
+ "what": "average brightness and colour strength (saturation) of the whole clip, percent change from clip 1",
+ "clip_1": "same clip for every chain",
+ "chains": {
+  "Clip 1's frame (normal keystone)": [
+   {
+    "clip": 2,
+    "brightness_pct": -2.9,
+    "saturation_pct": 3.7
+   },
+   {
+    "clip": 3,
+    "brightness_pct": -8.7,
+    "saturation_pct": 11.6
+   },
+   {
+    "clip": 4,
+    "brightness_pct": -9.2,
+    "saturation_pct": 12.9
+   },
+   {
+    "clip": 5,
+    "brightness_pct": -8.3,
+    "saturation_pct": 6.7
+   },
+   {
+    "clip": 6,
+    "brightness_pct": -8.9,
+    "saturation_pct": 9.9
+   },
+   {
+    "clip": 7,
+    "brightness_pct": -9.4,
+    "saturation_pct": 13.2
+   },
+   {
+    "clip": 8,
+    "brightness_pct": -10.2,
+    "saturation_pct": 14.4
+   },
+   {
+    "clip": 9,
+    "brightness_pct": -9.4,
+    "saturation_pct": 12.5
+   },
+   {
+    "clip": 10,
+    "brightness_pct": -7.3,
+    "saturation_pct": 5.5
+   },
+   {
+    "clip": 11,
+    "brightness_pct": -8.8,
+    "saturation_pct": 12.2
+   },
+   {
+    "clip": 12,
+    "brightness_pct": -9.2,
+    "saturation_pct": 13.7
+   },
+   {
+    "clip": 13,
+    "brightness_pct": -9.7,
+    "saturation_pct": 14.3
+   },
+   {
+    "clip": 14,
+    "brightness_pct": -10.0,
+    "saturation_pct": 15.6
+   },
+   {
+    "clip": 15,
+    "brightness_pct": -9.9,
+    "saturation_pct": 15.1
+   },
+   {
+    "clip": 16,
+    "brightness_pct": -7.5,
+    "saturation_pct": 12.5
+   },
+   {
+    "clip": 17,
+    "brightness_pct": -6.1,
+    "saturation_pct": 8.6
+   },
+   {
+    "clip": 18,
+    "brightness_pct": -9.3,
+    "saturation_pct": 11.5
+   },
+   {
+    "clip": 19,
+    "brightness_pct": -8.4,
+    "saturation_pct": 4.8
+   },
+   {
+    "clip": 20,
+    "brightness_pct": -8.3,
+    "saturation_pct": 10.2
+   }
+  ],
+  "Refined, denoise 0.2": [
+   {
+    "clip": 2,
+    "brightness_pct": -2.3,
+    "saturation_pct": 5.7
+   },
+   {
+    "clip": 3,
+    "brightness_pct": -7.7,
+    "saturation_pct": 14.6
+   },
+   {
+    "clip": 4,
+    "brightness_pct": -12.0,
+    "saturation_pct": 21.2
+   },
+   {
+    "clip": 5,
+    "brightness_pct": -12.9,
+    "saturation_pct": 17.0
+   },
+   {
+    "clip": 6,
+    "brightness_pct": -16.8,
+    "saturation_pct": 27.7
+   },
+   {
+    "clip": 7,
+    "brightness_pct": -18.1,
+    "saturation_pct": 35.5
+   },
+   {
+    "clip": 8,
+    "brightness_pct": -20.2,
+    "saturation_pct": 40.3
+   },
+   {
+    "clip": 9,
+    "brightness_pct": -23.4,
+    "saturation_pct": 41.7
+   },
+   {
+    "clip": 10,
+    "brightness_pct": -24.1,
+    "saturation_pct": 30.9
+   },
+   {
+    "clip": 11,
+    "brightness_pct": -24.8,
+    "saturation_pct": 40.3
+   },
+   {
+    "clip": 12,
+    "brightness_pct": -27.6,
+    "saturation_pct": 46.8
+   },
+   {
+    "clip": 13,
+    "brightness_pct": -29.5,
+    "saturation_pct": 50.9
+   },
+   {
+    "clip": 14,
+    "brightness_pct": -30.9,
+    "saturation_pct": 54.8
+   },
+   {
+    "clip": 15,
+    "brightness_pct": -31.7,
+    "saturation_pct": 58.6
+   },
+   {
+    "clip": 16,
+    "brightness_pct": -32.4,
+    "saturation_pct": 62.2
+   }
+  ],
+  "0.2 + WAS's brightness match": [
+   {
+    "clip": 2,
+    "brightness_pct": -4.4,
+    "saturation_pct": 7.9
+   },
+   {
+    "clip": 3,
+    "brightness_pct": -9.2,
+    "saturation_pct": 15.9
+   },
+   {
+    "clip": 4,
+    "brightness_pct": -12.3,
+    "saturation_pct": 21.7
+   },
+   {
+    "clip": 5,
+    "brightness_pct": -12.0,
+    "saturation_pct": 15.7
+   },
+   {
+    "clip": 6,
+    "brightness_pct": -15.3,
+    "saturation_pct": 26.3
+   },
+   {
+    "clip": 7,
+    "brightness_pct": -14.8,
+    "saturation_pct": 30.3
+   },
+   {
+    "clip": 8,
+    "brightness_pct": -16.2,
+    "saturation_pct": 32.5
+   },
+   {
+    "clip": 9,
+    "brightness_pct": -17.7,
+    "saturation_pct": 35.1
+   },
+   {
+    "clip": 10,
+    "brightness_pct": -15.2,
+    "saturation_pct": 27.6
+   }
+  ],
+  "0.2 + measured brightness match": [
+   {
+    "clip": 2,
+    "brightness_pct": -12.4,
+    "saturation_pct": 14.0
+   },
+   {
+    "clip": 3,
+    "brightness_pct": -14.7,
+    "saturation_pct": 22.2
+   },
+   {
+    "clip": 4,
+    "brightness_pct": -14.9,
+    "saturation_pct": 26.8
+   },
+   {
+    "clip": 5,
+    "brightness_pct": -12.8,
+    "saturation_pct": 20.0
+   },
+   {
+    "clip": 6,
+    "brightness_pct": -13.1,
+    "saturation_pct": 28.3
+   },
+   {
+    "clip": 7,
+    "brightness_pct": -11.2,
+    "saturation_pct": 35.2
+   },
+   {
+    "clip": 8,
+    "brightness_pct": -13.0,
+    "saturation_pct": 38.5
+   },
+   {
+    "clip": 9,
+    "brightness_pct": -14.9,
+    "saturation_pct": 40.5
+   },
+   {
+    "clip": 10,
+    "brightness_pct": -9.1,
+    "saturation_pct": 28.6
+   }
+  ],
+  "Refined, denoise 0.6 + colour match": [
+   {
+    "clip": 2,
+    "brightness_pct": -5.5,
+    "saturation_pct": 8.8
+   },
+   {
+    "clip": 3,
+    "brightness_pct": -9.8,
+    "saturation_pct": 15.4
+   },
+   {
+    "clip": 4,
+    "brightness_pct": -10.9,
+    "saturation_pct": 16.6
+   },
+   {
+    "clip": 5,
+    "brightness_pct": -10.5,
+    "saturation_pct": 9.8
+   },
+   {
+    "clip": 6,
+    "brightness_pct": -10.4,
+    "saturation_pct": 15.2
+   },
+   {
+    "clip": 7,
+    "brightness_pct": -9.7,
+    "saturation_pct": 17.9
+   },
+   {
+    "clip": 8,
+    "brightness_pct": -11.3,
+    "saturation_pct": 19.5
+   },
+   {
+    "clip": 9,
+    "brightness_pct": -11.8,
+    "saturation_pct": 16.3
+   },
+   {
+    "clip": 10,
+    "brightness_pct": -7.4,
+    "saturation_pct": 11.3
+   },
+   {
+    "clip": 11,
+    "brightness_pct": -10.6,
+    "saturation_pct": 23.8
+   },
+   {
+    "clip": 12,
+    "brightness_pct": -10.6,
+    "saturation_pct": 27.6
+   }
+  ]
+ }
+}
