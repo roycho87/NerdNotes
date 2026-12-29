@@ -1,0 +1,1778 @@
+{
+ "what": "Percent change against clip 1, frames 166-178 of each clip, whole frame. brightness = mean luma, color = mean HSV saturation, contrast = luma standard deviation.",
+ "runs": [
+  {
+   "run": "Plain H3 (no Nina)",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -5.0,
+     "color": 15.5,
+     "contrast": 3.4
+    },
+    {
+     "clip": 3,
+     "brightness": -8.6,
+     "color": 21.4,
+     "contrast": 6.7
+    },
+    {
+     "clip": 4,
+     "brightness": -12.9,
+     "color": 25.5,
+     "contrast": 10.0
+    },
+    {
+     "clip": 5,
+     "brightness": -18.6,
+     "color": 26.2,
+     "contrast": 8.8
+    },
+    {
+     "clip": 6,
+     "brightness": -18.6,
+     "color": 36.0,
+     "contrast": 9.3
+    },
+    {
+     "clip": 7,
+     "brightness": -20.9,
+     "color": 40.9,
+     "contrast": 12.7
+    },
+    {
+     "clip": 8,
+     "brightness": -21.8,
+     "color": 46.6,
+     "contrast": 24.2
+    },
+    {
+     "clip": 9,
+     "brightness": -21.5,
+     "color": 53.8,
+     "contrast": 34.8
+    },
+    {
+     "clip": 10,
+     "brightness": -25.7,
+     "color": 50.5,
+     "contrast": 29.0
+    },
+    {
+     "clip": 11,
+     "brightness": -29.8,
+     "color": 51.1,
+     "contrast": 27.7
+    },
+    {
+     "clip": 12,
+     "brightness": -27.9,
+     "color": 57.3,
+     "contrast": 30.2
+    },
+    {
+     "clip": 13,
+     "brightness": -28.3,
+     "color": 60.4,
+     "contrast": 34.2
+    },
+    {
+     "clip": 14,
+     "brightness": -26.3,
+     "color": 61.8,
+     "contrast": 42.4
+    },
+    {
+     "clip": 15,
+     "brightness": -28.0,
+     "color": 65.5,
+     "contrast": 41.4
+    },
+    {
+     "clip": 16,
+     "brightness": -29.6,
+     "color": 67.2,
+     "contrast": 45.0
+    },
+    {
+     "clip": 17,
+     "brightness": -30.8,
+     "color": 68.6,
+     "contrast": 45.4
+    },
+    {
+     "clip": 18,
+     "brightness": -34.0,
+     "color": 69.6,
+     "contrast": 41.7
+    },
+    {
+     "clip": 19,
+     "brightness": -33.1,
+     "color": 53.5,
+     "contrast": 44.7
+    },
+    {
+     "clip": 20,
+     "brightness": -26.8,
+     "color": 56.4,
+     "contrast": 49.5
+    }
+   ]
+  },
+  {
+   "run": "Every layer, blocks 0-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -0.6,
+     "color": -1.5,
+     "contrast": -2.4
+    },
+    {
+     "clip": 3,
+     "brightness": -1.2,
+     "color": -13.7,
+     "contrast": -10.0
+    },
+    {
+     "clip": 4,
+     "brightness": -3.4,
+     "color": -20.4,
+     "contrast": -20.1
+    },
+    {
+     "clip": 5,
+     "brightness": -5.1,
+     "color": -29.6,
+     "contrast": -23.3
+    },
+    {
+     "clip": 6,
+     "brightness": -2.0,
+     "color": -34.8,
+     "contrast": -26.4
+    },
+    {
+     "clip": 7,
+     "brightness": -1.8,
+     "color": -39.1,
+     "contrast": -28.5
+    },
+    {
+     "clip": 8,
+     "brightness": -1.8,
+     "color": -44.1,
+     "contrast": -31.7
+    },
+    {
+     "clip": 9,
+     "brightness": -4.1,
+     "color": -46.1,
+     "contrast": -33.5
+    },
+    {
+     "clip": 10,
+     "brightness": -1.5,
+     "color": -55.0,
+     "contrast": -38.4
+    }
+   ]
+  },
+  {
+   "run": "Attention only, 0-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -3.7,
+     "color": 6.8,
+     "contrast": -0.0
+    },
+    {
+     "clip": 3,
+     "brightness": -7.2,
+     "color": 12.7,
+     "contrast": 4.8
+    },
+    {
+     "clip": 4,
+     "brightness": -10.4,
+     "color": 16.6,
+     "contrast": 6.6
+    },
+    {
+     "clip": 5,
+     "brightness": -17.8,
+     "color": 13.8,
+     "contrast": 4.2
+    },
+    {
+     "clip": 6,
+     "brightness": -13.7,
+     "color": 19.4,
+     "contrast": 5.9
+    },
+    {
+     "clip": 7,
+     "brightness": -17.4,
+     "color": 22.3,
+     "contrast": 1.5
+    },
+    {
+     "clip": 8,
+     "brightness": -19.4,
+     "color": 22.6,
+     "contrast": 0.2
+    },
+    {
+     "clip": 9,
+     "brightness": -19.6,
+     "color": 25.0,
+     "contrast": 8.0
+    },
+    {
+     "clip": 10,
+     "brightness": -20.8,
+     "color": 5.7,
+     "contrast": -9.7
+    }
+   ]
+  },
+  {
+   "run": "MLP only, 0-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -1.1,
+     "color": 7.8,
+     "contrast": 5.3
+    },
+    {
+     "clip": 3,
+     "brightness": -4.3,
+     "color": 2.9,
+     "contrast": 2.7
+    },
+    {
+     "clip": 4,
+     "brightness": -6.9,
+     "color": 0.1,
+     "contrast": -3.4
+    },
+    {
+     "clip": 5,
+     "brightness": -9.2,
+     "color": -6.7,
+     "contrast": -7.2
+    },
+    {
+     "clip": 6,
+     "brightness": -7.3,
+     "color": -16.6,
+     "contrast": -4.3
+    },
+    {
+     "clip": 7,
+     "brightness": -4.4,
+     "color": -18.4,
+     "contrast": 1.6
+    },
+    {
+     "clip": 8,
+     "brightness": -5.0,
+     "color": -16.4,
+     "contrast": -3.4
+    },
+    {
+     "clip": 9,
+     "brightness": -5.2,
+     "color": -20.6,
+     "contrast": -4.2
+    },
+    {
+     "clip": 10,
+     "brightness": -6.0,
+     "color": -24.1,
+     "contrast": -7.9
+    }
+   ]
+  },
+  {
+   "run": "Norms only, 0-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -5.0,
+     "color": 15.4,
+     "contrast": 3.4
+    },
+    {
+     "clip": 3,
+     "brightness": -8.9,
+     "color": 21.9,
+     "contrast": 6.9
+    },
+    {
+     "clip": 4,
+     "brightness": -12.7,
+     "color": 25.1,
+     "contrast": 10.1
+    },
+    {
+     "clip": 5,
+     "brightness": -19.1,
+     "color": 26.7,
+     "contrast": 6.8
+    },
+    {
+     "clip": 6,
+     "brightness": -18.8,
+     "color": 36.9,
+     "contrast": 8.6
+    },
+    {
+     "clip": 7,
+     "brightness": -21.3,
+     "color": 41.7,
+     "contrast": 15.6
+    },
+    {
+     "clip": 8,
+     "brightness": -22.4,
+     "color": 48.5,
+     "contrast": 24.0
+    },
+    {
+     "clip": 9,
+     "brightness": -22.5,
+     "color": 53.9,
+     "contrast": 33.6
+    },
+    {
+     "clip": 10,
+     "brightness": -26.4,
+     "color": 54.3,
+     "contrast": 30.0
+    }
+   ]
+  },
+  {
+   "run": "Every layer, blocks 0-16",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -5.8,
+     "color": 12.9,
+     "contrast": 1.2
+    },
+    {
+     "clip": 3,
+     "brightness": -10.4,
+     "color": 14.8,
+     "contrast": 2.2
+    },
+    {
+     "clip": 4,
+     "brightness": -16.2,
+     "color": 15.4,
+     "contrast": -3.9
+    },
+    {
+     "clip": 5,
+     "brightness": -21.2,
+     "color": 13.1,
+     "contrast": -3.0
+    },
+    {
+     "clip": 6,
+     "brightness": -22.2,
+     "color": 21.7,
+     "contrast": -4.2
+    },
+    {
+     "clip": 7,
+     "brightness": -25.3,
+     "color": 25.1,
+     "contrast": -4.2
+    },
+    {
+     "clip": 8,
+     "brightness": -27.4,
+     "color": 28.7,
+     "contrast": 2.2
+    },
+    {
+     "clip": 9,
+     "brightness": -34.0,
+     "color": 26.7,
+     "contrast": -1.6
+    },
+    {
+     "clip": 10,
+     "brightness": -30.9,
+     "color": 22.8,
+     "contrast": 7.8
+    }
+   ]
+  },
+  {
+   "run": "Every layer, blocks 17-33",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -4.1,
+     "color": 10.5,
+     "contrast": 7.8
+    },
+    {
+     "clip": 3,
+     "brightness": -8.3,
+     "color": 22.4,
+     "contrast": 10.7
+    },
+    {
+     "clip": 4,
+     "brightness": -12.1,
+     "color": 26.6,
+     "contrast": 14.1
+    },
+    {
+     "clip": 5,
+     "brightness": -19.1,
+     "color": 26.9,
+     "contrast": 10.6
+    },
+    {
+     "clip": 6,
+     "brightness": -18.5,
+     "color": 36.4,
+     "contrast": 9.3
+    },
+    {
+     "clip": 7,
+     "brightness": -20.9,
+     "color": 40.5,
+     "contrast": 11.4
+    },
+    {
+     "clip": 8,
+     "brightness": -22.6,
+     "color": 44.2,
+     "contrast": 13.6
+    },
+    {
+     "clip": 9,
+     "brightness": -28.2,
+     "color": 45.9,
+     "contrast": 17.2
+    },
+    {
+     "clip": 10,
+     "brightness": -21.1,
+     "color": 30.6,
+     "contrast": 20.3
+    }
+   ]
+  },
+  {
+   "run": "Every layer, blocks 34-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": 1.5,
+     "color": 1.8,
+     "contrast": 1.7
+    },
+    {
+     "clip": 3,
+     "brightness": 1.6,
+     "color": -6.5,
+     "contrast": -0.9
+    },
+    {
+     "clip": 4,
+     "brightness": 1.4,
+     "color": -13.2,
+     "contrast": -4.6
+    },
+    {
+     "clip": 5,
+     "brightness": -0.3,
+     "color": -19.2,
+     "contrast": -9.5
+    },
+    {
+     "clip": 6,
+     "brightness": 1.8,
+     "color": -23.3,
+     "contrast": -8.8
+    },
+    {
+     "clip": 7,
+     "brightness": 3.8,
+     "color": -27.6,
+     "contrast": -5.3
+    },
+    {
+     "clip": 8,
+     "brightness": 3.7,
+     "color": -30.9,
+     "contrast": -3.5
+    },
+    {
+     "clip": 9,
+     "brightness": 4.4,
+     "color": -37.3,
+     "contrast": -11.5
+    },
+    {
+     "clip": 10,
+     "brightness": 2.1,
+     "color": -36.2,
+     "contrast": -13.3
+    }
+   ]
+  },
+  {
+   "run": "Attention + MLP, blocks 0-16",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -5.6,
+     "color": 13.0,
+     "contrast": 1.2
+    },
+    {
+     "clip": 3,
+     "brightness": -10.0,
+     "color": 14.4,
+     "contrast": 2.7
+    },
+    {
+     "clip": 4,
+     "brightness": -15.8,
+     "color": 15.0,
+     "contrast": -2.5
+    },
+    {
+     "clip": 5,
+     "brightness": -20.9,
+     "color": 13.8,
+     "contrast": -0.8
+    },
+    {
+     "clip": 6,
+     "brightness": -21.5,
+     "color": 21.3,
+     "contrast": -2.0
+    },
+    {
+     "clip": 7,
+     "brightness": -25.1,
+     "color": 26.8,
+     "contrast": -2.9
+    },
+    {
+     "clip": 8,
+     "brightness": -27.2,
+     "color": 30.5,
+     "contrast": 2.8
+    },
+    {
+     "clip": 9,
+     "brightness": -29.2,
+     "color": 38.8,
+     "contrast": 8.0
+    },
+    {
+     "clip": 10,
+     "brightness": -22.4,
+     "color": 33.6,
+     "contrast": 19.8
+    }
+   ]
+  },
+  {
+   "run": "Attention + MLP, blocks 17-33",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -4.1,
+     "color": 10.3,
+     "contrast": 7.6
+    },
+    {
+     "clip": 3,
+     "brightness": -7.6,
+     "color": 20.5,
+     "contrast": 11.3
+    },
+    {
+     "clip": 4,
+     "brightness": -11.7,
+     "color": 25.2,
+     "contrast": 14.6
+    },
+    {
+     "clip": 5,
+     "brightness": -18.5,
+     "color": 26.2,
+     "contrast": 14.2
+    },
+    {
+     "clip": 6,
+     "brightness": -17.8,
+     "color": 34.4,
+     "contrast": 12.5
+    },
+    {
+     "clip": 7,
+     "brightness": -19.9,
+     "color": 38.6,
+     "contrast": 14.3
+    },
+    {
+     "clip": 8,
+     "brightness": -22.1,
+     "color": 42.4,
+     "contrast": 16.1
+    },
+    {
+     "clip": 9,
+     "brightness": -26.6,
+     "color": 43.7,
+     "contrast": 21.8
+    },
+    {
+     "clip": 10,
+     "brightness": -3.6,
+     "color": 27.9,
+     "contrast": 51.7
+    }
+   ]
+  },
+  {
+   "run": "Attention + MLP, blocks 34-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": 2.0,
+     "color": 1.7,
+     "contrast": 3.0
+    },
+    {
+     "clip": 3,
+     "brightness": 2.2,
+     "color": -6.9,
+     "contrast": 0.8
+    },
+    {
+     "clip": 4,
+     "brightness": 1.1,
+     "color": -12.5,
+     "contrast": -3.8
+    },
+    {
+     "clip": 5,
+     "brightness": -0.5,
+     "color": -19.5,
+     "contrast": -9.0
+    },
+    {
+     "clip": 6,
+     "brightness": 1.7,
+     "color": -22.6,
+     "contrast": -8.3
+    },
+    {
+     "clip": 7,
+     "brightness": 3.7,
+     "color": -26.8,
+     "contrast": -4.9
+    },
+    {
+     "clip": 8,
+     "brightness": 4.0,
+     "color": -30.3,
+     "contrast": -2.9
+    },
+    {
+     "clip": 9,
+     "brightness": 5.8,
+     "color": -36.5,
+     "contrast": -8.8
+    },
+    {
+     "clip": 10,
+     "brightness": 3.7,
+     "color": -38.9,
+     "contrast": -12.1
+    }
+   ]
+  },
+  {
+   "run": "Attention only, blocks 0-25",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -5.9,
+     "color": 13.3,
+     "contrast": -0.2
+    },
+    {
+     "clip": 3,
+     "brightness": -10.4,
+     "color": 15.2,
+     "contrast": 1.8
+    },
+    {
+     "clip": 4,
+     "brightness": -16.2,
+     "color": 16.6,
+     "contrast": -3.0
+    },
+    {
+     "clip": 5,
+     "brightness": -20.8,
+     "color": 14.1,
+     "contrast": -1.9
+    },
+    {
+     "clip": 6,
+     "brightness": -22.3,
+     "color": 24.9,
+     "contrast": -3.4
+    },
+    {
+     "clip": 7,
+     "brightness": -25.0,
+     "color": 29.1,
+     "contrast": -1.3
+    },
+    {
+     "clip": 8,
+     "brightness": -26.1,
+     "color": 34.9,
+     "contrast": 10.1
+    },
+    {
+     "clip": 9,
+     "brightness": -28.0,
+     "color": 36.1,
+     "contrast": 12.0
+    },
+    {
+     "clip": 10,
+     "brightness": -33.7,
+     "color": 34.4,
+     "contrast": 5.6
+    }
+   ]
+  },
+  {
+   "run": "Attention only, blocks 26-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -2.3,
+     "color": 7.5,
+     "contrast": 4.1
+    },
+    {
+     "clip": 3,
+     "brightness": -6.8,
+     "color": 12.7,
+     "contrast": -0.1
+    },
+    {
+     "clip": 4,
+     "brightness": -8.1,
+     "color": 16.1,
+     "contrast": 5.1
+    },
+    {
+     "clip": 5,
+     "brightness": -17.8,
+     "color": 20.2,
+     "contrast": 5.5
+    },
+    {
+     "clip": 6,
+     "brightness": -11.6,
+     "color": 25.3,
+     "contrast": 13.8
+    },
+    {
+     "clip": 7,
+     "brightness": -16.0,
+     "color": 31.9,
+     "contrast": 8.4
+    },
+    {
+     "clip": 8,
+     "brightness": -17.6,
+     "color": 36.4,
+     "contrast": 10.3
+    },
+    {
+     "clip": 9,
+     "brightness": -17.3,
+     "color": 35.2,
+     "contrast": 19.0
+    },
+    {
+     "clip": 10,
+     "brightness": -14.4,
+     "color": 19.8,
+     "contrast": 15.3
+    }
+   ]
+  },
+  {
+   "run": "MLP only, blocks 0-25",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -4.7,
+     "color": 15.2,
+     "contrast": 3.9
+    },
+    {
+     "clip": 3,
+     "brightness": -8.8,
+     "color": 21.6,
+     "contrast": 7.1
+    },
+    {
+     "clip": 4,
+     "brightness": -13.2,
+     "color": 24.2,
+     "contrast": 8.1
+    },
+    {
+     "clip": 5,
+     "brightness": -19.2,
+     "color": 26.2,
+     "contrast": 9.0
+    },
+    {
+     "clip": 6,
+     "brightness": -18.9,
+     "color": 35.7,
+     "contrast": 9.3
+    },
+    {
+     "clip": 7,
+     "brightness": -22.3,
+     "color": 41.4,
+     "contrast": 11.1
+    },
+    {
+     "clip": 8,
+     "brightness": -25.0,
+     "color": 45.6,
+     "contrast": 14.0
+    },
+    {
+     "clip": 9,
+     "brightness": -29.2,
+     "color": 51.5,
+     "contrast": 20.3
+    },
+    {
+     "clip": 10,
+     "brightness": -30.3,
+     "color": 49.3,
+     "contrast": 21.4
+    }
+   ]
+  },
+  {
+   "run": "MLP only, blocks 26-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -1.0,
+     "color": 7.4,
+     "contrast": 5.3
+    },
+    {
+     "clip": 3,
+     "brightness": -4.3,
+     "color": 3.4,
+     "contrast": 3.5
+    },
+    {
+     "clip": 4,
+     "brightness": -7.2,
+     "color": 1.6,
+     "contrast": -2.2
+    },
+    {
+     "clip": 5,
+     "brightness": -9.4,
+     "color": -3.8,
+     "contrast": -5.8
+    },
+    {
+     "clip": 6,
+     "brightness": -6.1,
+     "color": -14.8,
+     "contrast": -3.5
+    },
+    {
+     "clip": 7,
+     "brightness": -3.8,
+     "color": -15.4,
+     "contrast": 3.0
+    },
+    {
+     "clip": 8,
+     "brightness": -4.6,
+     "color": -13.2,
+     "contrast": -0.5
+    },
+    {
+     "clip": 9,
+     "brightness": -5.9,
+     "color": -17.1,
+     "contrast": -1.6
+    },
+    {
+     "clip": 10,
+     "brightness": -6.6,
+     "color": -19.9,
+     "contrast": -2.6
+    }
+   ]
+  },
+  {
+   "run": "MLP only, blocks 26-37",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -3.9,
+     "color": 13.9,
+     "contrast": 4.3
+    },
+    {
+     "clip": 3,
+     "brightness": -7.7,
+     "color": 17.4,
+     "contrast": 6.6
+    },
+    {
+     "clip": 4,
+     "brightness": -11.0,
+     "color": 19.5,
+     "contrast": 6.2
+    },
+    {
+     "clip": 5,
+     "brightness": -14.6,
+     "color": 21.2,
+     "contrast": 4.9
+    },
+    {
+     "clip": 6,
+     "brightness": -14.2,
+     "color": 26.4,
+     "contrast": 10.0
+    },
+    {
+     "clip": 7,
+     "brightness": -16.0,
+     "color": 31.5,
+     "contrast": 10.5
+    },
+    {
+     "clip": 8,
+     "brightness": -17.7,
+     "color": 34.3,
+     "contrast": 13.3
+    },
+    {
+     "clip": 9,
+     "brightness": -21.6,
+     "color": 33.2,
+     "contrast": 16.3
+    },
+    {
+     "clip": 10,
+     "brightness": -13.6,
+     "color": 30.9,
+     "contrast": 30.6
+    }
+   ]
+  },
+  {
+   "run": "MLP only, blocks 32-43",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -4.4,
+     "color": 14.0,
+     "contrast": 5.1
+    },
+    {
+     "clip": 3,
+     "brightness": -8.1,
+     "color": 15.9,
+     "contrast": 6.5
+    },
+    {
+     "clip": 4,
+     "brightness": -12.1,
+     "color": 17.0,
+     "contrast": 5.7
+    },
+    {
+     "clip": 5,
+     "brightness": -16.3,
+     "color": 20.7,
+     "contrast": 6.1
+    },
+    {
+     "clip": 6,
+     "brightness": -13.2,
+     "color": 18.2,
+     "contrast": 12.6
+    },
+    {
+     "clip": 7,
+     "brightness": -14.0,
+     "color": 24.6,
+     "contrast": 19.2
+    },
+    {
+     "clip": 8,
+     "brightness": -15.4,
+     "color": 26.2,
+     "contrast": 22.3
+    },
+    {
+     "clip": 9,
+     "brightness": -20.2,
+     "color": 24.6,
+     "contrast": 24.0
+    },
+    {
+     "clip": 10,
+     "brightness": -19.7,
+     "color": 23.4,
+     "contrast": 28.6
+    }
+   ]
+  },
+  {
+   "run": "MLP only, blocks 38-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -1.7,
+     "color": 8.6,
+     "contrast": 4.7
+    },
+    {
+     "clip": 3,
+     "brightness": -4.7,
+     "color": 6.0,
+     "contrast": 2.6
+    },
+    {
+     "clip": 4,
+     "brightness": -8.4,
+     "color": 3.3,
+     "contrast": -2.0
+    },
+    {
+     "clip": 5,
+     "brightness": -11.0,
+     "color": -3.4,
+     "contrast": -4.1
+    },
+    {
+     "clip": 6,
+     "brightness": -9.0,
+     "color": -13.9,
+     "contrast": -2.3
+    },
+    {
+     "clip": 7,
+     "brightness": -8.1,
+     "color": -15.2,
+     "contrast": 3.2
+    },
+    {
+     "clip": 8,
+     "brightness": -6.6,
+     "color": -11.5,
+     "contrast": 3.3
+    },
+    {
+     "clip": 9,
+     "brightness": -8.8,
+     "color": -11.3,
+     "contrast": 4.2
+    },
+    {
+     "clip": 10,
+     "brightness": -10.9,
+     "color": -14.6,
+     "contrast": -3.7
+    },
+    {
+     "clip": 11,
+     "brightness": -11.0,
+     "color": -18.7,
+     "contrast": -6.1
+    },
+    {
+     "clip": 12,
+     "brightness": -7.3,
+     "color": -27.5,
+     "contrast": -5.2
+    },
+    {
+     "clip": 13,
+     "brightness": -5.0,
+     "color": -27.4,
+     "contrast": -2.7
+    },
+    {
+     "clip": 14,
+     "brightness": -6.3,
+     "color": -22.2,
+     "contrast": -2.1
+    },
+    {
+     "clip": 15,
+     "brightness": -9.6,
+     "color": -18.2,
+     "contrast": -2.3
+    },
+    {
+     "clip": 16,
+     "brightness": -6.5,
+     "color": -21.0,
+     "contrast": 1.1
+    },
+    {
+     "clip": 17,
+     "brightness": -8.2,
+     "color": -21.6,
+     "contrast": -6.5
+    },
+    {
+     "clip": 18,
+     "brightness": -9.6,
+     "color": -20.4,
+     "contrast": -11.2
+    },
+    {
+     "clip": 19,
+     "brightness": -9.7,
+     "color": -22.4,
+     "contrast": -13.1
+    },
+    {
+     "clip": 20,
+     "brightness": -9.7,
+     "color": -20.4,
+     "contrast": -10.8
+    }
+   ]
+  },
+  {
+   "run": "MLP only, blocks 42-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -2.1,
+     "color": 9.8,
+     "contrast": 4.1
+    },
+    {
+     "clip": 3,
+     "brightness": -5.0,
+     "color": 7.9,
+     "contrast": 3.8
+    },
+    {
+     "clip": 4,
+     "brightness": -8.4,
+     "color": 4.5,
+     "contrast": 1.0
+    },
+    {
+     "clip": 5,
+     "brightness": -12.9,
+     "color": 0.5,
+     "contrast": -1.9
+    },
+    {
+     "clip": 6,
+     "brightness": -11.1,
+     "color": -12.0,
+     "contrast": 2.0
+    },
+    {
+     "clip": 7,
+     "brightness": -8.7,
+     "color": -16.2,
+     "contrast": 9.6
+    },
+    {
+     "clip": 8,
+     "brightness": -7.9,
+     "color": -10.3,
+     "contrast": 9.7
+    },
+    {
+     "clip": 9,
+     "brightness": -10.3,
+     "color": -6.9,
+     "contrast": 10.9
+    },
+    {
+     "clip": 10,
+     "brightness": -12.9,
+     "color": -8.5,
+     "contrast": 8.3
+    },
+    {
+     "clip": 11,
+     "brightness": -14.8,
+     "color": -10.5,
+     "contrast": 2.1
+    },
+    {
+     "clip": 12,
+     "brightness": -14.1,
+     "color": -11.9,
+     "contrast": 4.7
+    },
+    {
+     "clip": 13,
+     "brightness": -14.3,
+     "color": -11.7,
+     "contrast": 7.5
+    },
+    {
+     "clip": 14,
+     "brightness": -12.9,
+     "color": -12.2,
+     "contrast": 11.3
+    },
+    {
+     "clip": 15,
+     "brightness": -15.8,
+     "color": -11.9,
+     "contrast": 7.3
+    },
+    {
+     "clip": 16,
+     "brightness": -13.2,
+     "color": -15.2,
+     "contrast": 9.6
+    },
+    {
+     "clip": 17,
+     "brightness": -13.5,
+     "color": -15.7,
+     "contrast": 11.0
+    },
+    {
+     "clip": 18,
+     "brightness": -15.0,
+     "color": -16.8,
+     "contrast": 2.7
+    },
+    {
+     "clip": 19,
+     "brightness": -14.7,
+     "color": -21.5,
+     "contrast": 3.2
+    },
+    {
+     "clip": 20,
+     "brightness": -13.4,
+     "color": -28.6,
+     "contrast": 0.1
+    }
+   ]
+  },
+  {
+   "run": "MLP only, blocks 44-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -1.9,
+     "color": 8.6,
+     "contrast": 4.1
+    },
+    {
+     "clip": 3,
+     "brightness": -5.2,
+     "color": 9.8,
+     "contrast": 4.6
+    },
+    {
+     "clip": 4,
+     "brightness": -9.6,
+     "color": 6.7,
+     "contrast": 0.8
+    },
+    {
+     "clip": 5,
+     "brightness": -13.0,
+     "color": 1.6,
+     "contrast": -0.9
+    },
+    {
+     "clip": 6,
+     "brightness": -12.5,
+     "color": 2.1,
+     "contrast": -3.5
+    },
+    {
+     "clip": 7,
+     "brightness": -13.7,
+     "color": 1.0,
+     "contrast": -2.0
+    },
+    {
+     "clip": 8,
+     "brightness": -14.8,
+     "color": -0.7,
+     "contrast": -2.4
+    },
+    {
+     "clip": 9,
+     "brightness": -16.3,
+     "color": -7.6,
+     "contrast": -0.8
+    },
+    {
+     "clip": 10,
+     "brightness": -16.6,
+     "color": -10.4,
+     "contrast": -1.8
+    }
+   ]
+  },
+  {
+   "run": "MLP only, blocks 38-48",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -2.8,
+     "color": 13.4,
+     "contrast": 8.4
+    },
+    {
+     "clip": 3,
+     "brightness": -6.4,
+     "color": 15.1,
+     "contrast": 9.8
+    },
+    {
+     "clip": 4,
+     "brightness": -10.6,
+     "color": 17.5,
+     "contrast": 10.9
+    },
+    {
+     "clip": 5,
+     "brightness": -15.2,
+     "color": 16.9,
+     "contrast": 8.4
+    },
+    {
+     "clip": 6,
+     "brightness": -14.8,
+     "color": 13.6,
+     "contrast": 13.4
+    },
+    {
+     "clip": 7,
+     "brightness": -13.0,
+     "color": 13.7,
+     "contrast": 11.2
+    },
+    {
+     "clip": 8,
+     "brightness": -12.6,
+     "color": 13.8,
+     "contrast": 16.0
+    },
+    {
+     "clip": 9,
+     "brightness": -11.8,
+     "color": 16.6,
+     "contrast": 20.7
+    },
+    {
+     "clip": 10,
+     "brightness": -12.8,
+     "color": 17.4,
+     "contrast": 23.7
+    }
+   ]
+  },
+  {
+   "run": "MLP only, 0-49, strength 0.4",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -4.0,
+     "color": 13.4,
+     "contrast": 4.4
+    },
+    {
+     "clip": 3,
+     "brightness": -8.1,
+     "color": 16.9,
+     "contrast": 6.4
+    },
+    {
+     "clip": 4,
+     "brightness": -12.0,
+     "color": 17.2,
+     "contrast": 5.6
+    },
+    {
+     "clip": 5,
+     "brightness": -17.3,
+     "color": 16.8,
+     "contrast": 3.3
+    },
+    {
+     "clip": 6,
+     "brightness": -18.0,
+     "color": 24.0,
+     "contrast": 5.7
+    },
+    {
+     "clip": 7,
+     "brightness": -19.9,
+     "color": 27.9,
+     "contrast": 6.1
+    },
+    {
+     "clip": 8,
+     "brightness": -22.2,
+     "color": 30.3,
+     "contrast": 8.5
+    },
+    {
+     "clip": 9,
+     "brightness": -25.5,
+     "color": 30.7,
+     "contrast": 11.1
+    },
+    {
+     "clip": 10,
+     "brightness": -24.8,
+     "color": 25.8,
+     "contrast": 17.4
+    }
+   ]
+  },
+  {
+   "run": "MLP only, 0-49, strength 0.5",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -3.7,
+     "color": 12.8,
+     "contrast": 4.4
+    },
+    {
+     "clip": 3,
+     "brightness": -7.3,
+     "color": 14.1,
+     "contrast": 5.8
+    },
+    {
+     "clip": 4,
+     "brightness": -11.6,
+     "color": 14.0,
+     "contrast": 3.6
+    },
+    {
+     "clip": 5,
+     "brightness": -15.9,
+     "color": 12.2,
+     "contrast": 2.6
+    },
+    {
+     "clip": 6,
+     "brightness": -15.6,
+     "color": 18.0,
+     "contrast": 4.8
+    },
+    {
+     "clip": 7,
+     "brightness": -16.5,
+     "color": 17.8,
+     "contrast": 6.9
+    },
+    {
+     "clip": 8,
+     "brightness": -15.9,
+     "color": 17.8,
+     "contrast": 10.6
+    },
+    {
+     "clip": 9,
+     "brightness": -18.8,
+     "color": 23.5,
+     "contrast": 15.0
+    },
+    {
+     "clip": 10,
+     "brightness": -11.2,
+     "color": 6.2,
+     "contrast": 23.0
+    }
+   ]
+  },
+  {
+   "run": "MLP only, 0-49, strength 0.6",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -3.3,
+     "color": 11.9,
+     "contrast": 4.5
+    },
+    {
+     "clip": 3,
+     "brightness": -6.5,
+     "color": 11.5,
+     "contrast": 5.2
+    },
+    {
+     "clip": 4,
+     "brightness": -10.9,
+     "color": 10.9,
+     "contrast": 2.9
+    },
+    {
+     "clip": 5,
+     "brightness": -16.4,
+     "color": 9.9,
+     "contrast": 0.5
+    },
+    {
+     "clip": 6,
+     "brightness": -12.5,
+     "color": 3.1,
+     "contrast": 6.3
+    },
+    {
+     "clip": 7,
+     "brightness": -12.9,
+     "color": 7.9,
+     "contrast": 11.3
+    },
+    {
+     "clip": 8,
+     "brightness": -14.9,
+     "color": 14.4,
+     "contrast": 13.0
+    },
+    {
+     "clip": 9,
+     "brightness": -19.9,
+     "color": 13.2,
+     "contrast": 16.3
+    },
+    {
+     "clip": 10,
+     "brightness": -18.7,
+     "color": 8.5,
+     "contrast": 14.8
+    }
+   ]
+  },
+  {
+   "run": "MLP 38-49 + attention 0-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -1.8,
+     "color": -0.5,
+     "contrast": -4.7
+    },
+    {
+     "clip": 3,
+     "brightness": -2.5,
+     "color": -7.5,
+     "contrast": -6.2
+    },
+    {
+     "clip": 4,
+     "brightness": -4.6,
+     "color": -15.1,
+     "contrast": -12.9
+    },
+    {
+     "clip": 5,
+     "brightness": -8.8,
+     "color": -20.2,
+     "contrast": -18.2
+    },
+    {
+     "clip": 6,
+     "brightness": -5.7,
+     "color": -24.7,
+     "contrast": -19.2
+    },
+    {
+     "clip": 7,
+     "brightness": -2.1,
+     "color": -31.7,
+     "contrast": -17.9
+    },
+    {
+     "clip": 8,
+     "brightness": -4.1,
+     "color": -33.3,
+     "contrast": -21.9
+    },
+    {
+     "clip": 9,
+     "brightness": -7.2,
+     "color": -34.0,
+     "contrast": -27.1
+    },
+    {
+     "clip": 10,
+     "brightness": -8.2,
+     "color": -41.2,
+     "contrast": -30.2
+    }
+   ]
+  },
+  {
+   "run": "MLP 38-49 + attention 0-25",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": -2.5,
+     "color": 6.2,
+     "contrast": 0.8
+    },
+    {
+     "clip": 3,
+     "brightness": -6.5,
+     "color": 0.9,
+     "contrast": -4.0
+    },
+    {
+     "clip": 4,
+     "brightness": -10.8,
+     "color": -2.1,
+     "contrast": -13.8
+    },
+    {
+     "clip": 5,
+     "brightness": -13.5,
+     "color": -11.2,
+     "contrast": -17.6
+    },
+    {
+     "clip": 6,
+     "brightness": -11.2,
+     "color": -19.2,
+     "contrast": -13.1
+    },
+    {
+     "clip": 7,
+     "brightness": -9.3,
+     "color": -16.9,
+     "contrast": -13.7
+    },
+    {
+     "clip": 8,
+     "brightness": -11.2,
+     "color": -19.2,
+     "contrast": -15.3
+    },
+    {
+     "clip": 9,
+     "brightness": -13.1,
+     "color": -21.9,
+     "contrast": -23.2
+    },
+    {
+     "clip": 10,
+     "brightness": -14.3,
+     "color": -25.2,
+     "contrast": -26.5
+    }
+   ]
+  },
+  {
+   "run": "MLP 38-49 + attention 26-49",
+   "clips": [
+    {
+     "clip": 2,
+     "brightness": 0.2,
+     "color": -2.4,
+     "contrast": -2.0
+    },
+    {
+     "clip": 3,
+     "brightness": -0.2,
+     "color": -8.3,
+     "contrast": -3.9
+    },
+    {
+     "clip": 4,
+     "brightness": -0.5,
+     "color": -10.9,
+     "contrast": -2.6
+    },
+    {
+     "clip": 5,
+     "brightness": -4.0,
+     "color": -15.0,
+     "contrast": -5.9
+    },
+    {
+     "clip": 6,
+     "brightness": -3.2,
+     "color": -18.4,
+     "contrast": -8.4
+    },
+    {
+     "clip": 7,
+     "brightness": -2.2,
+     "color": -22.7,
+     "contrast": -3.7
+    },
+    {
+     "clip": 8,
+     "brightness": -3.4,
+     "color": -23.9,
+     "contrast": -3.9
+    },
+    {
+     "clip": 9,
+     "brightness": -1.1,
+     "color": -27.7,
+     "contrast": -0.9
+    },
+    {
+     "clip": 10,
+     "brightness": 2.9,
+     "color": -38.3,
+     "contrast": 1.6
+    }
+   ]
+  }
+ ]
+}
